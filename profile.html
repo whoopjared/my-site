@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>About Me</title>
+    </head>
+    <body>
+        <header>
+            <h1>Jared Wackyn Laordin</h1>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section id="about">
+                <h2>About me</h2>
+                <p>
+                    I'm Jared Wackyn Laordin, a student in UPHSD-Molino who enjoys
+                    building websites and exploring things.
+                </p>
+                <img
+                    src="photo.jpg"
+                    alt="Portrait of Jared Wackyn Laordin wearing a dark suit and tie."
+                    width="200"
+                    height="200"
+                />
+            </section>
+            <section id="interests">
+                <h2>What I like</h2>
+                <ul>
+                    <li>Building websites</li>
+                    <li>Exploring things</li>
+                    <li>Learning web development</li>
+                </ul>
+            </section>
+            <section id="contact">
+                <h2>Contact me</h2>
+                <form>
+                    <label for="name">Full name</label>
+                    <input id="name" type="text" required />
+
+                    <label for="email">Email</label>
+                    <input id="email" type="email" required />
+
+                    <fieldset>
+                        <legend>Preferred contact</legend>
+                        <input id="contact-email" type="radio" name="contact" value="email" />
+                        <label for="contact-email">Email</label>
+
+                        <input id="contact-phone" type="radio" name="contact" value="phone" />
+                        <label for="contact-phone">Phone</label>
+                    </fieldset>
+
+                    <button type="submit">Send</button>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 Jared Wackyn Laordin</p>
+        </footer>
+    </body>
+</html>
